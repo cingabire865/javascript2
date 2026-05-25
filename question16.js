@@ -5,3 +5,4 @@ let quizPassed = true;
 console.log(completedLessons > 10); // true
 console.log(quizPassed); // true
 console.log(completedLessons > 10 && quizPassed); // true
+
